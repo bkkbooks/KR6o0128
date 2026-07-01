@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6o0128/v1
+canonical_location: https://kanripo.org/bkk/KR6o0128/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 勸發諸王要偈
+  identifiers:
+    alt_id:
+    - T32n1673
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1673.xml
+    old_id: T32n1673
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0128_000.yaml, hash: 'sha256:988ae5ff9de654ad78b2126a1d4cb789cdd778cc287d581dcc9d7900c9a128bc'}
+  - {seq: 1, filename: KR6o0128_001.yaml, hash: 'sha256:f5ae810984e717a001316dc1eae6eb8c13314cfc3123247851d39225e29c1adc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0128_001.markers.yaml, hash: 'sha256:34f0193369e3baaa19fa5aebef9bf5b38d0b96c52c6a14913c4374b44c36c330'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0128_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2735
+  label: 勸發諸王要偈
+  type: juan
+  level: 1
+hash: sha256:27ebbe1130998f475e8e6caedc0364a546e46cce66b69c30cb2bdabcf4ceb609
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

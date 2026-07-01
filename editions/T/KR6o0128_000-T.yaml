@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0128/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 勸發諸王要偈
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1673.xml
+    old_id: T32n1673
+hash: sha256:988ae5ff9de654ad78b2126a1d4cb789cdd778cc287d581dcc9d7900c9a128bc
