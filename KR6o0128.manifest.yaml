@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0128_000.yaml, hash: 'sha256:988ae5ff9de654ad78b2126a1d4cb789cdd778cc287d581dcc9d7900c9a128bc'}
-  - {seq: 1, filename: KR6o0128_001.yaml, hash: 'sha256:f5ae810984e717a001316dc1eae6eb8c13314cfc3123247851d39225e29c1adc'}
+  - {seq: 1, filename: KR6o0128_001.yaml, hash: 'sha256:11f00179ef41105e414ff07d8f358067012bebed35a253227761b9b6950c7094'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6o0128_001.markers.yaml, hash: 'sha256:34f0193369e3baaa19fa5aebef9bf5b38d0b96c52c6a14913c4374b44c36c330'}
+  - {seq: 0, role: markers, filename: assets/KR6o0128_000.markers.yaml, hash: 'sha256:780fc8a318a50950b9ecc0b686de4b0339ede13ee2050d7679c940ac3dd388c2'}
+  - {seq: 1, role: markers, filename: assets/KR6o0128_001.markers.yaml, hash: 'sha256:bee2fc2c4e49132a08e783ed834479e226d2dce0e4acc9d1411c81b1196ea75a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 勸發諸王要偈
   type: juan
   level: 1
-hash: sha256:27ebbe1130998f475e8e6caedc0364a546e46cce66b69c30cb2bdabcf4ceb609
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:8346d9f8dd5992b4353294da5cd48e034148ce772213c4c0c145ef3fab37a077
