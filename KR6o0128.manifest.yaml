@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6o0128/v1
 canonical_location: https://kanripo.org/bkk/KR6o0128/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 勸發諸王要偈
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0128_000.yaml, hash: 'sha256:988ae5ff9de654ad78b2126a1d4cb789cdd778cc287d581dcc9d7900c9a128bc'}
-  - {seq: 1, filename: KR6o0128_001.yaml, hash: 'sha256:11f00179ef41105e414ff07d8f358067012bebed35a253227761b9b6950c7094'}
+  - {seq: 1, filename: KR6o0128_001.yaml, hash: 'sha256:65cb2e462c01dc88d9cfc94fc9201732895593e7a611e5f5be755f711f8e6691'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6o0128_000.markers.yaml, hash: 'sha256:780fc8a318a50950b9ecc0b686de4b0339ede13ee2050d7679c940ac3dd388c2'}
-  - {seq: 1, role: markers, filename: assets/KR6o0128_001.markers.yaml, hash: 'sha256:bee2fc2c4e49132a08e783ed834479e226d2dce0e4acc9d1411c81b1196ea75a'}
+  - {seq: 1, role: markers, filename: assets/KR6o0128_001.markers.yaml, hash: 'sha256:8d8a5492ab79aae245c36ea86c64513d171212ae23689db2e06c090f347a3cdb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 勸發諸王要偈
   type: juan
   level: 1
-hash: sha256:8346d9f8dd5992b4353294da5cd48e034148ce772213c4c0c145ef3fab37a077
+hash: sha256:f35e15e4db221aa83cd5430194d24f27ee7f44f530394775d89fa172c7d45de2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
